@@ -17,7 +17,7 @@ This wiki page lists instructions specifically for class EECE 571G 202, lecture 
 ## Instructions for Ropsten Testnet
 * Download repo
 * Run `yarn install` to install all dependencies
-* Run `npx hardhat node` in one terminal to spin up a hardhat node
+* Create a new `.env` file in project root directory with credentials (follow `.env.example`).
 * Run `npm run deploy`, it should deploy to your localhost. 
 * Update `proxyAddress`'s value to the newly deployed `Upgradable` contract address in `read.ts` file.
 * Run `npm run read`, you will see data from the contract, including its version that should have value 1.
