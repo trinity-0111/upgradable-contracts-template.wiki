@@ -1,4 +1,4 @@
-This wiki page lists instructions specifically for class EECE 571G 202, lecture - Upgradable Smart Contract.
+This wiki page lists instructions specifically for class EECE 571G, lecture - Upgradable Smart Contract.
 
 ## Instructions for localhost
 
