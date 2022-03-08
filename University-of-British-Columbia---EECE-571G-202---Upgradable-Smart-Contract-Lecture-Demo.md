@@ -1,9 +1,11 @@
 This wiki page lists instructions specifically for class EECE 571G 202, lecture - Upgradable Smart Contract.
 
-## Pre-requisite:
+## Instructions for localhost
+
+### Pre-requisite:
 * Install `npm`, `node`, `yarn`
 
-## Instructions for localhost
+### Steps
 * Download repo
 * Run `yarn install` to install all dependencies
 * Run `npx hardhat node` in one terminal to spin up a hardhat node
@@ -15,6 +17,12 @@ This wiki page lists instructions specifically for class EECE 571G 202, lecture 
 * Run `npm run read-localhost`, you will see its version is updated to 2 while other data aren't changed (by choice).
 
 ## Instructions for Ropsten Testnet
+### Pre-requisite:
+* Install `npm`, `node`, `yarn`
+* [Infura](https://infura.io/) or [Alchemy](https://www.alchemy.com/) account
+* [Etherscan account](https://etherscan.io) and API key
+
+### Steps
 * Download repo
 * Run `yarn install` to install all dependencies
 * Create a new `.env` file in project root directory with credentials (follow `.env.example`).
