@@ -21,6 +21,7 @@ This wiki page lists instructions specifically for class EECE 571G, lecture - Up
 * Install `npm`, `node`, `yarn`
 * [Infura](https://infura.io/) or [Alchemy](https://www.alchemy.com/) account
 * [Etherscan account](https://etherscan.io) and API key
+* A wallet with Rospten ETH
 
 ### Steps
 * Download repo
