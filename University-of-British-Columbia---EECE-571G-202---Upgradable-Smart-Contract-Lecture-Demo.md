@@ -1,0 +1,26 @@
+This wiki page lists instructions specifically for class EECE 571G 202, lecture - Upgradable Smart Contract.
+
+## Pre-requisite:
+* Install `npm`, `node`, `yarn`
+
+## Instructions for localhost
+* Download repo
+* Run `yarn install` to install all dependencies
+* Run `npx hardhat node` in one terminal to spin up a hardhat node
+* Run `npm run deploy-localhost`, it should deploy to your localhost. 
+* Update `proxyAddress`'s value to the newly deployed `Upgradable` contract address in `read.ts` file.
+* Run `npm run read-localhost`, you will see data from the contract, including its version that should have value 1.
+* Update `proxyAddress`'s value to the newly deployed `Upgradable` contract address in `upgrade.ts` file.
+* Run `npm run upgrade-localhost` to upgrade contract `Upgradable` to `UpgradableV2`
+* Run `npm run read-localhost`, you will see its version is updated to 2 while other data aren't changed (by choice).
+
+## Instructions for Ropsten Testnet
+* Download repo
+* Run `yarn install` to install all dependencies
+* Run `npx hardhat node` in one terminal to spin up a hardhat node
+* Run `npm run deploy`, it should deploy to your localhost. 
+* Update `proxyAddress`'s value to the newly deployed `Upgradable` contract address in `read.ts` file.
+* Run `npm run read`, you will see data from the contract, including its version that should have value 1.
+* Update `proxyAddress`'s value to the newly deployed `Upgradable` contract address in `upgrade.ts` file.
+* Run `npm run upgrade` to upgrade contract `Upgradable` to `UpgradableV2`
+* Run `npm run read`, you will see its version is updated to 2 while other data aren't changed (by choice).
